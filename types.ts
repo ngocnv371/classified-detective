@@ -4,6 +4,7 @@ export interface DossierArticle {
   title: string;
   summary: string;
   status: 'CLASSIFIED' | 'DECLASSIFIED' | 'TOP_SECRET';
+  isPremium?: boolean; // New: indicates if it needs a credit to unlock
 }
 
 export interface DetectiveProfile {
@@ -20,4 +21,10 @@ export interface DetailedReport {
   content: string;
   timestamp: string;
   location: string;
+}
+
+export interface UserAccount {
+  credits: number;
+  isPro: boolean;
+  investigationsToday: number;
 }
