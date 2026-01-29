@@ -1,0 +1,7 @@
+{
+  "name": "Project CLASSIFIED: The Detective",
+  "description": "An AI-powered social game where objects and pets are investigated. Upload a photo to uncover their secret double lives and hidden criminal records.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
